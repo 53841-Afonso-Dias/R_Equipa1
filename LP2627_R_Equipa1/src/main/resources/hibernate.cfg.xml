@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Ligação à base de dados MySQL (a base é criada automaticamente se não existir) -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/lp2627_r_equipa1?createDatabaseIfNotExist=true&amp;serverTimezone=UTC</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">AfonsoDias2006#</property>
+        <property name="hibernate.connection.pool_size">5</property>
+
+        <!-- O Hibernate cria/atualiza as tabelas -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <property name="hibernate.show_sql">false</property>
+
+        <!-- Classes mapeadas -->
+        <mapping class="pt.upt.lp.api.model.Utilizador"/>
+        <mapping class="pt.upt.lp.api.model.Categoria"/>
+        <mapping class="pt.upt.lp.api.model.Local"/>
+        <mapping class="pt.upt.lp.api.model.Ocorrencia"/>
+
+    </session-factory>
+</hibernate-configuration>
